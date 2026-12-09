@@ -1,7 +1,7 @@
 (defsystem "html-markdown"
   :version "0.1.0"
   :description "Render the markdown-protocol block / inline AST (markdown, or org via org-markup) as html-protocol nodes"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "markdown-protocol" "0.2.0")
                (:version "html-protocol" "0.1.1"))
