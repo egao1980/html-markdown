@@ -13,7 +13,7 @@
   :in-order-to ((test-op (test-op "html-markdown/tests"))))
 
 (defsystem "html-markdown/tests"
-  :depends-on ("html-markdown" "rove")
+  :depends-on ("html-markdown" (:version "rove" "0.11.1"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
